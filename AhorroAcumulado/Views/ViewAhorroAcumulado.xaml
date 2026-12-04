@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="AhorroAcumulado.Views.ViewAhorroAcumulado"
+    Title="Control de una meta de ahorro">
+
+	<VerticalStackLayout Padding="20" Spacing="12">
+
+		<Label
+            Text="Control de una meta de ahorro"
+            FontSize="24"
+            HorizontalOptions="Center" />
+
+		<Entry
+            Placeholder="Ingresa tu ahorro actual"
+            Keyboard="Numeric"
+            Text="{Binding AhorroActual}" />
+
+		<Entry
+            Placeholder="Ingresa tu nueva aportación"
+            Keyboard="Numeric"
+            Text="{Binding NuevaAportacion}" />
+
+		<Entry
+            Placeholder="Ingresa la meta de ahorro"
+            Keyboard="Numeric"
+            Text="{Binding MetaAhorro}" />
+
+		<Button
+            Text="Calcular"
+            Command="{Binding CalcularCommand}" />
+
+		<Label
+            Text="{Binding Mensaje}"
+            TextColor="Red" />
+
+		<Label Text="Resultado:" />
+
+		<Label
+            Text="{Binding Resultado}"
+            FontSize="22"
+            FontAttributes="Bold" />
+
+	</VerticalStackLayout>
+
+</ContentPage>
